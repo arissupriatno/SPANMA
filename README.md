@@ -1,1 +1,1 @@
-# SPANMA
+copyright# ADELWINNUGROHO
